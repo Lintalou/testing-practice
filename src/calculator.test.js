@@ -4,3 +4,8 @@ test("addition", () => {
     expect(Calculator.add(6, 2)).toBe(8);
     expect(Calculator.add(45, 25)).toBe(70);
 })
+
+test("subtraction", () => {
+    expect(Calculator.sub(8, 2).toBe(6));
+    expect(Calculator.sub(20, 40).toBe(-20));
+})
