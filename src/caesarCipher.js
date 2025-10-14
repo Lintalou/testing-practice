@@ -1,3 +1,32 @@
-function caesarCipher(string, key) { }
+function generateCipherAlphabet(alphabet, key) {
+    const cipherAlphabet = new Array(26);
 
-export { caesarCipher };
+    alphabet.forEach((letter) => {
+        const letterIndex = alphabet.indexOf(letter);
+
+        if (letterIndex - key < 0) {
+            const newIndex = (letterIndex - key) + alphabet.length;
+
+            cipherAlphabet[newIndex] = letter;
+        } else {
+            const newIndex = letterIndex - key;
+
+            cipherAlphabet[newIndex] = letter;
+        }
+    })
+
+    return cipherAlphabet;
+}
+
+function caesarCipher(string, key) {
+    const plainAlphabet = ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o",
+        "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"];
+
+    const cipherAlphabet = generateCipherAlphabet(plainAlphabet, key);
+
+    return cipherAlphabet;
+}
+
+console.log(caesarCipher("s", 3));
+
+//export { caesarCipher };
