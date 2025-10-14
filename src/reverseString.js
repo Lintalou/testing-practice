@@ -1,3 +1,8 @@
-function reverse(string) { }
+function reverseString(string) {
+    const splitted = string.split("");
+    const reversed = splitted.reverse().join("");
 
-export { reverse };
+    return reversed;
+}
+
+export { reverseString };

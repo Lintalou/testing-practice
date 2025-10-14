@@ -1,6 +1,6 @@
-import { reverse } from "./reverseString";
+import { reverseString } from "./reverseString";
 
 test("take some strings and return them reversed", () => {
-    expect(reverse("chicken")).toBe("nekcihc");
-    expect(reverse("ssass")).toBe("ssass");
+    expect(reverseString("chicken")).toBe("nekcihc");
+    expect(reverseString("ssass")).toBe("ssass");
 })
