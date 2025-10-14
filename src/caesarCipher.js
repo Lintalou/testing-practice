@@ -24,9 +24,16 @@ function caesarCipher(string, key) {
 
     const cipherAlphabet = generateCipherAlphabet(plainAlphabet, key);
 
-    return cipherAlphabet;
+    const encryptedString = [];
+    const stringSplitted = string.split("");
+
+    stringSplitted.forEach((letter) => {
+        const letterIndexInPlainAlpha = plainAlphabet.indexOf(letter);
+
+        encryptedString.push(cipherAlphabet[letterIndexInPlainAlpha]);
+    })
+
+    return encryptedString.join("");
 }
 
-console.log(caesarCipher("s", 3));
-
-//export { caesarCipher };
+export { caesarCipher };
