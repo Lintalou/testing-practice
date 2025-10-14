@@ -15,3 +15,8 @@ test("multiply", () => {
     expect(Calculator.multiply(-5, 5)).toBe(-25);
     expect(Calculator.multiply(8, 3)).toBe(24);
 })
+
+test("division", () => {
+    expect(Calculator.divide(8, 2)).toBe(4);
+    expect(Calculator.divide(3, 2)).toBe(1.5);
+})
