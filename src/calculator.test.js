@@ -9,3 +9,9 @@ test("subtraction", () => {
     expect(Calculator.sub(8, 2)).toBe(6);
     expect(Calculator.sub(20, 40)).toBe(-20);
 })
+
+test("multiply", () => {
+    expect(Calculator.multiply(5, 5)).toBe(25);
+    expect(Calculator.multiply(-5, 5)).toBe(-25);
+    expect(Calculator.multiply(8, 3)).toBe(24);
+})
