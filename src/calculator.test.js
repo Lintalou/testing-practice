@@ -6,6 +6,6 @@ test("addition", () => {
 })
 
 test("subtraction", () => {
-    expect(Calculator.sub(8, 2).toBe(6));
-    expect(Calculator.sub(20, 40).toBe(-20));
+    expect(Calculator.sub(8, 2)).toBe(6);
+    expect(Calculator.sub(20, 40)).toBe(-20);
 })
