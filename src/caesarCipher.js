@@ -28,6 +28,11 @@ function caesarCipher(string, key) {
     const stringSplitted = string.split("");
 
     stringSplitted.forEach((letter) => {
+        if (letter === " ") {
+            encryptedString.push(letter);
+            return;
+        }
+
         const letterIndexInPlainAlpha = plainAlphabet.indexOf(letter);
 
         encryptedString.push(cipherAlphabet[letterIndexInPlainAlpha]);
