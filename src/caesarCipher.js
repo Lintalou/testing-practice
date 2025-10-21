@@ -1,15 +1,16 @@
 function generateCipherAlphabet(alphabet, key) {
     const cipherAlphabet = new Array(26);
+    const keyMod = key % 26
 
     alphabet.forEach((letter) => {
         const letterIndex = alphabet.indexOf(letter);
 
-        if (letterIndex - key < 0) {
-            const newIndex = (letterIndex - key) + alphabet.length;
+        if (letterIndex - keyMod < 0) {
+            const newIndex = (letterIndex - keyMod) + alphabet.length;
 
             cipherAlphabet[newIndex] = letter;
         } else {
-            const newIndex = letterIndex - key;
+            const newIndex = letterIndex - keyMod;
 
             cipherAlphabet[newIndex] = letter;
         }
