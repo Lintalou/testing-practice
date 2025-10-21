@@ -7,6 +7,6 @@ test("simple strings", () => {
 })
 
 test("punctuation and higher shift", () => {
-    expect(caesarCipher("Hello, World!", 15)).toBe("Wtaao, Ldgas!");
+    expect(caesarCipher("Hello, World!", 15)).toBe("Wtaad, Ldgas!");
     expect(caesarCipher("!>,./.,,|||", 3)).toBe("!>,./.,,|||");
 })
