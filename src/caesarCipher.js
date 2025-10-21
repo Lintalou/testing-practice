@@ -24,21 +24,25 @@ function caesarCipher(string, key) {
 
     const cipherAlphabet = generateCipherAlphabet(plainAlphabet, key);
 
-    const encryptedString = [];
+    const encryptedStringArr = [];
     const stringSplitted = string.split("");
 
     stringSplitted.forEach((letter) => {
         if (letter === " ") {
-            encryptedString.push(letter);
+            encryptedStringArr.push(letter);
             return;
         }
 
-        const letterIndexInPlainAlpha = plainAlphabet.indexOf(letter);
+        const letterIndexInAlphabet = plainAlphabet.indexOf(letter.toLowerCase());
 
-        encryptedString.push(cipherAlphabet[letterIndexInPlainAlpha]);
+        if (letter !== letter.toLowerCase()) {
+            encryptedStringArr.push(cipherAlphabet[letterIndexInAlphabet].toUpperCase());
+        } else {
+            encryptedStringArr.push(cipherAlphabet[letterIndexInAlphabet]);
+        }
     })
 
-    return encryptedString.join("");
+    return encryptedStringArr.join("");
 }
 
 export { caesarCipher };
