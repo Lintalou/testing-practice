@@ -14,3 +14,7 @@ test("punctuation and higher shift", () => {
 test("really high shift", () => {
     expect(caesarCipher("julius caesar", 33)).toBe("qbspbz jhlzhy");
 })
+
+test("negative shift", () => {
+    expect(caesarCipher("abc", -3)).toBe("xyz");
+})
