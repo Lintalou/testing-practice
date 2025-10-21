@@ -28,12 +28,12 @@ function caesarCipher(string, key) {
     const stringSplitted = string.split("");
 
     stringSplitted.forEach((letter) => {
-        if (letter === " ") {
+        const letterIndexInAlphabet = plainAlphabet.indexOf(letter.toLowerCase());
+
+        if (!plainAlphabet.includes(letter.toLowerCase())) {
             encryptedStringArr.push(letter);
             return;
         }
-
-        const letterIndexInAlphabet = plainAlphabet.indexOf(letter.toLowerCase());
 
         if (letter !== letter.toLowerCase()) {
             encryptedStringArr.push(cipherAlphabet[letterIndexInAlphabet].toUpperCase());
