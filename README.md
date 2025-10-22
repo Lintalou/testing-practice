@@ -1,0 +1,3 @@
+This is just for trying out testing with jest. Usually I already test my functions and its various parts  already when I'm making them, you know just to make sure that a local variable is what I thought it is. Jest is only useful for the later part where you want to check the function final output I guess which you can also already do manually. Though some up-sides of jest I can see right now are the test result looks nice, maybe the various matchers could be useful and you can also run all the test files in a folder. Its down-sides are npm, needs babel for ES6 module and you have to look at the docs for the matcher to use, if you're not familiar with it.
+
+Overall I guess it's a no brainer if I'm working on a project with npm and want to follow Test Driven Development.
