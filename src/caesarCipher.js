@@ -5,14 +5,26 @@ function generateCipherAlphabet(alphabet, key) {
     alphabet.forEach((letter) => {
         const letterIndex = alphabet.indexOf(letter);
 
-        if (letterIndex - keyMod < 0) {
-            const newIndex = (letterIndex - keyMod) + alphabet.length;
+        if (keyMod < 0) {
+            if (letterIndex - keyMod >= alphabet.length) {
+                const newIndex = (letterIndex - keyMod) - alphabet.length;
 
-            cipherAlphabet[newIndex] = letter;
+                cipherAlphabet[newIndex] = letter;
+            } else {
+                const newIndex = letterIndex - keyMod;
+
+                cipherAlphabet[newIndex] = letter;
+            }
         } else {
-            const newIndex = letterIndex - keyMod;
+            if (letterIndex - keyMod < 0) {
+                const newIndex = (letterIndex - keyMod) + alphabet.length;
 
-            cipherAlphabet[newIndex] = letter;
+                cipherAlphabet[newIndex] = letter;
+            } else {
+                const newIndex = letterIndex - keyMod;
+
+                cipherAlphabet[newIndex] = letter;
+            }
         }
     })
 
